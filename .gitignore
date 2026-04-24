@@ -1,0 +1,8 @@
+upload/
+*.pyc
+__pycache__/
+node_modules/
+.next/
+.env
+*.log
+.DS_Store

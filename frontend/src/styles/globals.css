@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --shore-primary: #0ea5e9;
+  --shore-secondary: #0369a1;
+}
+
+body {
+  @apply bg-gray-50 text-gray-900;
+}
+
+/* React Flow customization */
+.react-flow__node {
+  @apply rounded-lg shadow-md;
+}
+
+.react-flow__edge-path {
+  @apply stroke-gray-400;
+}
